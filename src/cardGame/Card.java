@@ -2,21 +2,21 @@ package cardGame;
 
 public class Card {
 
-	int number;
+	String number;
 	String suit;
 	int value;
 	
 	public void describe() {
-		System.out.print(number);
-		System.out.print(suit);
-		System.out.print(value);
+		System.out.print("Number: " + number + " ");
+		System.out.print("Suit: " + suit + " ");
+		System.out.print("Value: " + value);
 	}
-	public Card(int number, String suit, int value) {
+	public Card(String number, String suit, int value) {
 		this.number = number;
 		this.suit = suit;
 		this.value = value;
 	}
-	public int getNumber() {
+	public String getNumber() {
 		return this.number;
 	}
 	public String getSuit() {

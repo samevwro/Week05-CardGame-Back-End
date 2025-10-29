@@ -38,7 +38,7 @@ public class CardGame {
 			//
 			System.out.println("\nQuestion 1: Card Class");
 			// Add your code here to instantiate a Card
-			Card card1 = new Card(4, "diamonds", 4);
+			Card card1 = new Card("4", "Diamond", 4);
 			
 			// Call the describe method on the newly instantiated card.
 			card1.describe();
