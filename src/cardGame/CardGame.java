@@ -94,7 +94,7 @@ public class CardGame {
 			
 			
 			
-			
+			System.out.println(deck1.getHand(5));
 			
 			
 			
@@ -104,14 +104,16 @@ public class CardGame {
 			// 			number of players for a game) and returns a Map<String, List<Card>>
 			// 			that represents each player (i.e. "Player 1", "Player 2", etc..) 
 			//			and their cards.
-			//
+			//			
 			// 			The method should create a new instance of Deck, shuffle it,
 			// 			and deal the cards out to the "players" in the Map.
 			System.out.println("\nQuestion 5: Create Game");
 			// Call your method here
 
 			
+			Game game1 = new Game();
 			
+			System.out.println(game1.gameStart(3));
 			
 			
 			

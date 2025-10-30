@@ -18,21 +18,32 @@ public class Deck {
 		 }}}
 	
 	public void discribe() {
-		System.out.println(cards);
+		System.out.println("\n" + cards);
+	}
+	
+	public int DeckSize() {
+		return cards.size();
 	}
 	
 	public void deckSuffle() {
 		for(Card card: cards) {
 			tempDeck.add(card);
 		}
+		
 		cards.clear();
 		for(int i = 0; i < 52; i++) {
 			Random random = new Random(); 
 			int randomIndex = random.nextInt(tempDeck.size());
 			cards.add(tempDeck.get(randomIndex));
 			tempDeck.remove(randomIndex);
+		}}
+	
+	public List<Card> getHand(int numOfCards) {
+		List<Card> tempHand = new ArrayList<Card>();
+		for(int i = 0; i < numOfCards; i++) {
+			tempHand.add(cards.get(i));
+			cards.remove(i);
 		}
-		
-		
+		return tempHand;
 	}
 }

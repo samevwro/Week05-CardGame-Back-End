@@ -7,9 +7,9 @@ public class Card {
 	int value;
 	
 	public void describe() {
-		System.out.print("Number: " + number + " ");
-		System.out.print("Suit: " + suit + " ");
-		System.out.print("Value: " + value);
+		System.out.print("\n Number: " + number + " ");
+		System.out.print("\n Suit: " + suit + " ");
+		System.out.print("\n Value: " + value);
 	}
 	public Card(String number, String suit, int value) {
 		this.number = number;
