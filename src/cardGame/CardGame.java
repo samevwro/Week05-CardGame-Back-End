@@ -38,12 +38,13 @@ public class CardGame {
 			//
 			System.out.println("\nQuestion 1: Card Class");
 			// Add your code here to instantiate a Card
+			
 			Card card1 = new Card("4", "Diamond", 4);
 			
 			// Call the describe method on the newly instantiated card.
+			
+			
 			card1.describe();
-			
-			
 			
 
 			// 2. Deck Class:
@@ -62,11 +63,15 @@ public class CardGame {
 			System.out.println("\nQuestion 2: Deck Class");
 		    // Add your code here to instantiate a Deck	
 		    
+			Deck deck1 = new Deck();
+			
+		    deck1.populateDeck();
+			
 		    
 		    // Call the describe method on the newly instantiated deck.
 		    
 		    
-		    
+			deck1.discribe();
 		    
 			
 			
@@ -75,12 +80,12 @@ public class CardGame {
 			System.out.println("\nQuestion 3: Deck shuffle() method");
 			// Test your method here
 			
-			
+			deck1.deckSuffle();
 			
 			// Call the describe method on the newly shuffled deck.
 
-			
-			
+			deck1.discribe();
+						
 			
 			// 4. Deck draw() Method:
 			//		Add a draw method within the Deck Class

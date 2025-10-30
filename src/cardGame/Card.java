@@ -16,14 +16,9 @@ public class Card {
 		this.suit = suit;
 		this.value = value;
 	}
-	public String getNumber() {
-		return this.number;
-	}
-	public String getSuit() {
-		return this.suit;
-	}
-	public int getValue() {
-		return this.value;
+	@Override
+	public String toString() {
+		return this.number + " of " + this.suit + ": Value " + this.value;
 	}
 	
 }
